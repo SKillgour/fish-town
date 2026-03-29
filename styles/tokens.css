@@ -1,0 +1,18 @@
+:root {
+  --color-primary: #0b2340;
+  --color-accent: #f0a500;
+  --color-accent-hover: #d48f00;
+  --color-accent-2: #1a8a7e;
+  --color-bg: #f8f9fa;
+  --color-surface: #eef2f5;
+  --color-dark-surface: #0b2340;
+  --color-text: #0b2340;
+  --color-text-muted: #546a7b;
+  --color-text-on-dark: #eef5f8;
+  --font-heading: 'Nunito', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius: 8px;
+  --radius-lg: 16px;
+  --transition: 0.25s ease;
+  --container: 1200px;
+}
