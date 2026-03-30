@@ -81,7 +81,7 @@ export default function FTHero() {
         </h1>
 
         <p className="ft-hero__sub" ref={subRef}>
-          Fish, chips, noodles, curries and Malaysian specials. Cooked in 100% pure rice bran oil.
+          Fish, chips, noodles, curries and Chinese favourites. Cooked in 100% pure rice bran oil.
           Pick up or order online.
         </p>
 

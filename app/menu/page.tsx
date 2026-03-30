@@ -5,7 +5,7 @@ import FTScrollAnimations from "@/components/FTScrollAnimations";
 export const metadata: Metadata = {
   title: "Menu | Fishtown Takeaways | Palmerston North",
   description:
-    "Fish & chips, burgers, noodles, curries and Malaysian specials. Full menu for Fishtown Takeaways, 392 Ferguson Street, Palmerston North.",
+    "Fish & chips, burgers, noodles, curries and Chinese favourites. Full menu for Fishtown Takeaways, 392 Ferguson Street, Palmerston North.",
 };
 
 const menuData = [
@@ -40,11 +40,10 @@ const menuData = [
     title: "Noodles",
     borderColor: "teal",
     items: [
+      { name: "Chow Mein", price: "$13" },
       { name: "Stir-Fried Hokkien Noodles", price: "$14" },
-      { name: "Laksa Noodle Soup", price: "$14" },
-      { name: "Pad Thai", price: "$13" },
+      { name: "Wonton Noodle Soup", price: "$14" },
       { name: "Fried Rice", price: "$12" },
-      { name: "Nasi Goreng", note: "Malaysian fried rice", price: "$13" },
     ],
   },
   {
@@ -53,7 +52,7 @@ const menuData = [
     borderColor: "teal",
     items: [
       { name: "Butter Chicken Curry", price: "$14" },
-      { name: "Malaysian Beef Rendang", price: "$15" },
+      { name: "Black Bean Beef", price: "$15" },
       { name: "Vegetable Curry", price: "$12" },
       { name: "Chicken Satay on Rice", price: "$14" },
     ],
@@ -70,22 +69,22 @@ const menuData = [
   },
 ];
 
-const malaysianSpecials = [
+const chineseFavourites = [
   {
-    name: "Roti Canai",
-    desc: "Flaky layered flatbread served with curry dipping sauce. Malaysian street food at its best.",
+    name: "Spring Rolls",
+    desc: "Crispy golden rolls filled with pork and vegetables. A classic starter or side with any meal.",
   },
   {
-    name: "Char Kway Teow",
-    desc: "Flat rice noodles wok-fried over high heat with bean sprouts, egg and dark soy. Smoky and satisfying.",
+    name: "Honey Soy Chicken",
+    desc: "Tender chicken pieces glazed in a rich honey soy sauce. Sweet, sticky and impossible to resist.",
   },
   {
-    name: "Nasi Lemak",
-    desc: "Coconut rice with sambal, anchovies, peanuts and egg. Malaysia's national dish, done properly.",
+    name: "Sweet and Sour Pork",
+    desc: "Crispy pork in a tangy, glossy sauce with pineapple and capsicum. The NZ Chinese takeaway staple.",
   },
   {
-    name: "Mee Goreng Mamak",
-    desc: "Spicy fried yellow noodles the Mamak stall way. A late-night classic made for daytime here.",
+    name: "Lemon Chicken",
+    desc: "Lightly battered chicken breast in a bright lemon sauce. Clean flavour, generous serve.",
   },
 ];
 
@@ -153,19 +152,19 @@ export default function MenuPage() {
             </div>
           ))}
 
-          {/* Malaysian Specials */}
+          {/* Chinese Favourites */}
           <div className="ft-menu-section ft-reveal">
             <div className="ft-menu-section__header">
               <div className="ft-menu-section__border ft-menu-section__border--teal" />
               <div>
-                <h2 className="ft-menu-section__title">Malaysian Specials</h2>
+                <h2 className="ft-menu-section__title">Chinese Favourites</h2>
                 <p className="ft-menu-section__note">
-                  Ask us what is available today. These rotate daily based on what we have made fresh.
+                  The classics NZ knows and loves. Ask us what is available today.
                 </p>
               </div>
             </div>
             <div className="ft-menu-specials">
-              {malaysianSpecials.map((item) => (
+              {chineseFavourites.map((item) => (
                 <div key={item.name} className="ft-menu-special-card">
                   <p className="ft-menu-special-card__name">{item.name}</p>
                   <p className="ft-menu-special-card__desc">{item.desc}</p>

@@ -33,17 +33,17 @@ const categories = [
   {
     key: "noodles",
     name: "Noodles",
-    desc: "Hokkien, Laksa, Pad Thai, Nasi Goreng. Real Malaysian noodle craft.",
+    desc: "Chow mein, hokkien stir-fry, wonton noodle soup. Made in the wok every time.",
     tag: "Bowl",
     photoId: "photo-1569050467447-ce54b3bbc37d",
     cardClass: "ft-category-card--d",
   },
   {
-    key: "malaysian",
-    name: "Malaysian Specials",
-    desc: "Roti Canai, Char Kway Teow, Nasi Lemak. Ask us what is on today.",
+    key: "chinese",
+    name: "Chinese Favourites",
+    desc: "Sweet and sour, honey soy, black bean beef. The classics NZ knows and loves.",
     tag: "Heritage",
-    photoId: "photo-1517248135467-4c7edcad34c4",
+    photoId: "photo-1765461743456-e3e2960e4635",
     cardClass: "ft-category-card--e",
   },
   {
@@ -73,8 +73,8 @@ export default function HomePage() {
               Six reasons to come back.
             </h2>
             <p className="ft-section__desc">
-              From a classic snapper in golden batter to a bowl of Laksa that takes you straight to
-              Penang. Everything made fresh. Nothing pre-made.
+              From a classic snapper in golden batter to a plate of honey soy chicken or chow mein.
+              Everything made fresh. Nothing pre-made.
             </p>
           </div>
 
@@ -172,8 +172,8 @@ export default function HomePage() {
                   <div>
                     <h3 className="ft-why__feature-title">Made Fresh Daily</h3>
                     <p className="ft-why__feature-desc">
-                      Nothing sits in a bain-marie all day. Rendang, Laksa, Char Kway Teow
-                      - each batch made from scratch. You can tell the difference.
+                      Nothing sits in a bain-marie all day. Chow mein, honey soy, sweet and sour,
+                      each batch made from scratch. You can tell the difference.
                     </p>
                   </div>
                 </div>
